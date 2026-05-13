@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Forms tag</h1>
+
+    <form action="" method="" autocomplete="" enctype="">
+        <fieldset> 
+             <legend>Form title</legend>
+
+             <label for="username">Enter username</label>
+             <input type="text" name="username" id="username" placeholder="enter username" required>
+             
+             <br><br>
+
+             <label for="password">Enter password</label>
+             <input type="password" name="password" id="password" placeholder="enter password" required>
+             <br><br>
+
+             <input type="submit">
+             <input type="reset">
+        </fieldset>
+    </form>
+
+    <!-- 
+            form tags
+                1. form tag
+                    attributes
+                        action = server url address / path
+                        method = 
+                            post - hide the input data 
+                            get  - print the input data in url
+                        autocomplete = 
+                            on - clear the browser form history
+                            off - will not clear 
+                        enctype = 
+                            application/x-www-form-urlencode - default
+                            multipart/form-data - only for file input
+                            
+                2. fieldset tag (optional) - draws a border line around the form
+                3. legend tag (optional)  - breaks the fieldset to add form title
+                4. input tag
+                    attributes
+                        type = decides the type of the input
+                        name = field name (unique)
+                        id = field id (same as name)
+                        placeholder = hint for users
+                        required = it checks the input type and empty
+                        readonly = it makes the input write protected (only read) 
+    -->
+</body>
+</html>

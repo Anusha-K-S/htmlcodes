@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>template</h1>
+
+    <button id="showBtn">Show hidden content</button>
+
+    <template>
+        <img src="https://picsum.photos/200/200" alt="no image">
+        <h4>Username</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam amet ut at consequatur dolore! Nihil cupiditate voluptatum, tempore vitae possimus doloribus pariatur sequi deleniti magnam dicta voluptas, eligendi atque dolorum.</p>
+    </template>
+    
+    <script>
+        document.getElementById("showBtn").onclick = function() {
+            let temp = document.getElementsByTagName("template")[0]
+            let clone = temp.content.cloneNode(true)
+            document.body.appendChild(clone)
+        }
+    </script>
+</body>
+</html>

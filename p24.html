@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #can {
+            width: 400px;
+            height: 400px;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+<body>
+    <h1>Canvas tag</h1>
+    <canvas id="can"></canvas>
+
+    <script>
+        var ca = document.getElementById("can");
+        var ctx = ca.getContext("2d");
+        ctx.fillStyle = "green"
+        //ctx.fillRect(50,20,90,30); // fillRect(x,y,width,height)
+       // ctx.strokeRect(80,60,90,30);
+
+       ctx.fillText("Welcome to Javascript",30,40)
+       ctx.strokeText("This is canvas", 60,60)
+    </script>
+</body>
+</html> 

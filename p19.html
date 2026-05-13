@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        progress {
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <h1>progress tag</h1>
+    <!-- is used in displaying progress of data uploading, downloading, importing and exporting data, etc -->
+
+    <progress value="0" min="0" max="100" step="1" id="prog"></progress>
+     <h4 id="status"></h4>
+
+    <script>
+       let progEl = document.getElementById("prog");
+       let status = document.getElementById("status")
+       let x = 0;
+        function handler() {
+
+            if(x <= 100) {
+                progEl.value = x;
+                status.innerText = x +"%";
+                x++;
+            } else {
+                status.innerText = "download completed";
+            }
+        }
+
+        setInterval(handler,1000)
+    </script>
+</body>
+</html>
